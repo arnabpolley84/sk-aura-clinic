@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-clinic-ivory: #F8FAF9;
+  --color-clinic-mist: #EEF3F2;
+  --color-clinic-border: #DCE5E4;
+  --color-clinic-teal: #0D6E6E;
+  --color-clinic-teal-dark: #0A5454;
+  --color-clinic-deep: #0F292E;
+  --color-clinic-gold: #B8935A;
+  --color-clinic-ink: #1A2B2E;
+  --color-clinic-muted: #526669;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-clinic-ink);
+    background-color: #ffffff;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
